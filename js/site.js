@@ -146,10 +146,12 @@
       opt_general: 'General Partnership Inquiry',
       lbl_msg: 'Message *',
       ph_msg: 'Tell us about your products, regulatory needs, or supply requirements...',
-      err_msg: 'Please write a short message (at least 10 characters).',
-      btn_send: 'Send Message',
+      err_msg: 'Please write a short message (at least 3 characters).',
+      btn_send: 'Send via WhatsApp',
       ok_title: 'Almost done! Press Send in WhatsApp.',
-      ok_sub: 'Your details are ready in a WhatsApp chat. If it did not open, contact us at info@gyroecdis.com.',
+      ok_sub: 'Your details are ready in a WhatsApp chat. If it did not open automatically, click the button below or email info@gyroecdis.com.',
+      wa_open_btn: 'Open WhatsApp Message',
+      wa_header: 'New Inquiry — GyroECDIS Website',
 
       info_title: 'Direct Contact',
       info_sub: 'Headquartered in Cairo — bridging global manufacturers with Egypt’s healthcare ecosystem.',
@@ -322,10 +324,12 @@
       opt_general: 'استفسار شراكة عامة',
       lbl_msg: 'الرسالة *',
       ph_msg: 'أخبرنا عن منتجاتك أو احتياجات التسجيل والتوريد...',
-      err_msg: 'يرجى كتابة رسالة مختصرة (10 أحرف على الأقل).',
-      btn_send: 'إرسال الرسالة',
+      err_msg: 'يرجى كتابة رسالة مختصرة (3 أحرف على الأقل).',
+      btn_send: 'إرسال عبر واتساب',
       ok_title: 'خطوة أخيرة! اضغط إرسال في واتساب.',
-      ok_sub: 'بياناتك جاهزة في محادثة واتساب. لو لم تفتح المحادثة، راسلنا على info@gyroecdis.com.',
+      ok_sub: 'بياناتك جاهزة في محادثة واتساب. إذا لم تفتح تلقائياً، اضغط الزر بالأسفل أو راسلنا على info@gyroecdis.com.',
+      wa_open_btn: 'فتح رسالة واتساب',
+      wa_header: 'استفسار جديد — موقع GyroECDIS',
 
       info_title: 'بيانات التواصل المباشر',
       info_sub: 'مقرنا الرئيسي في القاهرة — نربط المصنّعين العالميين بمنظومة الرعاية الصحية في مصر.',
@@ -498,10 +502,12 @@
       opt_general: '综合合作咨询',
       lbl_msg: '咨询内容 *',
       ph_msg: '请简述您的产品、注册或采购需求...',
-      err_msg: '请填写至少 10 个字符的咨询内容。',
-      btn_send: '提交咨询',
+      err_msg: '请填写至少 3 个字符的咨询内容。',
+      btn_send: '通过 WhatsApp 发送',
       ok_title: '最后一步！请在 WhatsApp 中点击发送。',
-      ok_sub: '您的信息已填入 WhatsApp 对话框。如未打开，请发送邮件至 info@gyroecdis.com。',
+      ok_sub: '您的信息已填入 WhatsApp 对话框。如未自动打开，请点击下方按钮或发送邮件至 info@gyroecdis.com。',
+      wa_open_btn: '打开 WhatsApp 消息',
+      wa_header: '新咨询 — GyroECDIS 官网',
 
       info_title: '直接联系方式',
       info_sub: '总部位于开罗 — 连接全球医疗制造商与埃及医疗生态。',
@@ -1492,8 +1498,42 @@
     }
 
     const contactForm = document.getElementById('contactForm');
-    contactForm?.addEventListener('submit', e => {
-      e.preventDefault();
+    const submitWaBtn = document.getElementById('submitWaBtn');
+    const normalizeDigits = s => s
+      .replace(/[٠-٩]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+      .replace(/[۰-۹]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)));
+
+    function buildWhatsAppUrl() {
+      const dict = I18N[currentLang];
+      const nameVal = document.getElementById('cName')?.value || '';
+      const contactVal = document.getElementById('cContact')?.value || '';
+      const companyVal = document.getElementById('cCompany')?.value || '';
+      const serviceEl = document.getElementById('cService');
+      const serviceVal = serviceEl?.options[serviceEl.selectedIndex]?.text || '';
+      const msgVal = document.getElementById('cMessage')?.value || '';
+
+      const fields = [
+        [dict.lbl_name, nameVal],
+        [dict.lbl_contact, contactVal],
+        [dict.lbl_company, companyVal],
+        [dict.lbl_service, serviceVal],
+        [dict.lbl_msg, msgVal]
+      ];
+      const body = fields
+        .filter(([, value]) => value && value.trim())
+        .map(([label, value]) => `*${label.replace(/\s*\*$/, '')}:* ${value.trim()}`)
+        .join('\n');
+      const text = `${dict.wa_header}\n${body}`;
+      return `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(text)}`;
+    }
+
+    function syncWhatsAppLinks() {
+      const url = buildWhatsAppUrl();
+      submitWaBtn?.setAttribute('href', url);
+      return url;
+    }
+
+    function validateContactForm() {
       const nameEl = document.getElementById('cName');
       const contactEl = document.getElementById('cContact');
       const msgEl = document.getElementById('cMessage');
@@ -1502,38 +1542,63 @@
       if (!nameEl.value.trim() || nameEl.value.trim().length < 2) { nameEl.classList.add('is-invalid'); valid = false; }
       else nameEl.classList.remove('is-invalid');
 
-      const cVal = contactEl.value.trim();
-      const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cVal);
-      const isPhone = /^[\d+\s\-()]{7,20}$/.test(cVal);
+      const cNorm = normalizeDigits(contactEl.value.trim());
+      const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cNorm);
+      const isPhone = /^[\d+\s\-()]{7,20}$/.test(cNorm);
       if (!isEmail && !isPhone) { contactEl.classList.add('is-invalid'); valid = false; }
       else contactEl.classList.remove('is-invalid');
 
-      if (msgEl.value.trim().length < 10) { msgEl.classList.add('is-invalid'); valid = false; }
+      if (msgEl.value.trim().length < 3) { msgEl.classList.add('is-invalid'); valid = false; }
       else msgEl.classList.remove('is-invalid');
 
-      if (valid) {
-        const dict = I18N[currentLang];
-        const serviceEl = document.getElementById('cService');
-        const fields = [
-          [dict.lbl_name, nameEl.value],
-          [dict.lbl_contact, cVal],
-          [dict.lbl_company, document.getElementById('cCompany')?.value],
-          [dict.lbl_service, serviceEl?.options[serviceEl.selectedIndex]?.text],
-          [dict.lbl_msg, msgEl.value]
-        ];
-        const text = fields
-          .filter(([, value]) => value && value.trim())
-          .map(([label, value]) => `*${label.replace(/\s*\*$/, '')}:* ${value.trim()}`)
-          .join('\n');
-        const url = `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(text)}`;
+      if (!valid) contactForm?.querySelector('.is-invalid')?.focus();
+      return valid;
+    }
+
+    if (contactForm) {
+      syncWhatsAppLinks();
+      ['cName', 'cContact', 'cCompany', 'cService', 'cMessage'].forEach(id => {
+        const el = document.getElementById(id);
+        el?.addEventListener('input', () => {
+          el.classList.remove('is-invalid');
+          syncWhatsAppLinks();
+        });
+        el?.addEventListener('change', syncWhatsAppLinks);
+      });
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => setTimeout(syncWhatsAppLinks, 0));
+      });
+
+      submitWaBtn?.addEventListener('click', e => {
+        if (!validateContactForm()) {
+          e.preventDefault();
+          return;
+        }
+        const url = syncWhatsAppLinks();
+        const waLink = document.getElementById('waDirectLink');
+        if (waLink) waLink.setAttribute('href', url);
+        const successBox = document.getElementById('formSuccess');
+        successBox?.classList.remove('d-none');
+        setTimeout(() => {
+          contactForm.reset();
+          syncWhatsAppLinks();
+        }, 200);
+      });
+
+      contactForm.addEventListener('submit', e => {
+        e.preventDefault();
+        if (!validateContactForm()) return;
+        const url = syncWhatsAppLinks();
+        const waLink = document.getElementById('waDirectLink');
+        if (waLink) waLink.setAttribute('href', url);
+        document.getElementById('formSuccess')?.classList.remove('d-none');
         const win = window.open(url, '_blank');
         if (win) win.opener = null;
-        else window.location.href = url;
-
-        document.getElementById('formSuccess')?.classList.remove('d-none');
         contactForm.reset();
-      }
-    });
+        syncWhatsAppLinks();
+      });
+    }
 
     const navbar = document.getElementById('siteNavbar');
     const progressBar = document.getElementById('scroll-progress');
