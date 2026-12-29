@@ -2,7 +2,7 @@
   'use strict';
 
   const COMPANY = {
-    email: 'gyroecdis@outlook.com',
+    email: 'info@gyroecdis.com',
     phoneIntl: '+201063434286',
     whatsapp: '201063434286',
     gmtwebUrl: 'https://www.facebook.com/profile.php?id=100090592885243&locale=ar_AR'
@@ -148,8 +148,8 @@
       ph_msg: 'Tell us about your products, regulatory needs, or supply requirements...',
       err_msg: 'Please write a short message (at least 10 characters).',
       btn_send: 'Send Message',
-      ok_title: 'Thank you! Your inquiry has been received.',
-      ok_sub: 'Your message passed validation. For urgent inquiries, reach us directly via WhatsApp or gyroecdis@outlook.com.',
+      ok_title: 'Almost done! Press Send in WhatsApp.',
+      ok_sub: 'Your details are ready in a WhatsApp chat. If it did not open, contact us at info@gyroecdis.com.',
 
       info_title: 'Direct Contact',
       info_sub: 'Headquartered in Cairo — bridging global manufacturers with Egypt’s healthcare ecosystem.',
@@ -324,8 +324,8 @@
       ph_msg: 'أخبرنا عن منتجاتك أو احتياجات التسجيل والتوريد...',
       err_msg: 'يرجى كتابة رسالة مختصرة (10 أحرف على الأقل).',
       btn_send: 'إرسال الرسالة',
-      ok_title: 'شكراً لك! تم استلام استفسارك بنجاح.',
-      ok_sub: 'تم التحقق من البيانات محلياً. للاستفسارات العاجلة يمكنك مراسلتنا فوراً عبر واتساب أو gyroecdis@outlook.com.',
+      ok_title: 'خطوة أخيرة! اضغط إرسال في واتساب.',
+      ok_sub: 'بياناتك جاهزة في محادثة واتساب. لو لم تفتح المحادثة، راسلنا على info@gyroecdis.com.',
 
       info_title: 'بيانات التواصل المباشر',
       info_sub: 'مقرنا الرئيسي في القاهرة — نربط المصنّعين العالميين بمنظومة الرعاية الصحية في مصر.',
@@ -500,8 +500,8 @@
       ph_msg: '请简述您的产品、注册或采购需求...',
       err_msg: '请填写至少 10 个字符的咨询内容。',
       btn_send: '提交咨询',
-      ok_title: '感谢您的联系！我们已收到您的咨询信息。',
-      ok_sub: '表单已通过本地校验。如需加急沟通，请直接通过 WhatsApp 或 gyroecdis@outlook.com 联系我们。',
+      ok_title: '最后一步！请在 WhatsApp 中点击发送。',
+      ok_sub: '您的信息已填入 WhatsApp 对话框。如未打开，请发送邮件至 info@gyroecdis.com。',
 
       info_title: '直接联系方式',
       info_sub: '总部位于开罗 — 连接全球医疗制造商与埃及医疗生态。',
@@ -1096,7 +1096,6 @@
                 <h5 data-i18n="ft_contact">Contact Info</h5>
                 <p class="small mb-2" style="color: rgba(220,234,247,0.75);" data-i18n="info_addr"></p>
                 <p class="small mb-1"><a class="footer-link" href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
-                <p class="small mb-1"><a class="footer-link" href="mailto:info@gyroecdis.com">info@gyroecdis.com</a></p>
                 <p class="small mb-1"><a class="footer-link" href="mailto:Eman@gyroecdis.com">Eman@gyroecdis.com</a></p>
                 <p class="small mb-0"><a class="footer-link" href="tel:${COMPANY.phoneIntl}" dir="ltr">+20 106 343 4286</a></p>
               </div>
@@ -1513,6 +1512,24 @@
       else msgEl.classList.remove('is-invalid');
 
       if (valid) {
+        const dict = I18N[currentLang];
+        const serviceEl = document.getElementById('cService');
+        const fields = [
+          [dict.lbl_name, nameEl.value],
+          [dict.lbl_contact, cVal],
+          [dict.lbl_company, document.getElementById('cCompany')?.value],
+          [dict.lbl_service, serviceEl?.options[serviceEl.selectedIndex]?.text],
+          [dict.lbl_msg, msgEl.value]
+        ];
+        const text = fields
+          .filter(([, value]) => value && value.trim())
+          .map(([label, value]) => `*${label.replace(/\s*\*$/, '')}:* ${value.trim()}`)
+          .join('\n');
+        const url = `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(text)}`;
+        const win = window.open(url, '_blank');
+        if (win) win.opener = null;
+        else window.location.href = url;
+
         document.getElementById('formSuccess')?.classList.remove('d-none');
         contactForm.reset();
       }
