@@ -2,7 +2,7 @@
   'use strict';
 
   const COMPANY = {
-    email: 'info@gyroecdis.com',
+    email: 'Info@Gyroecdis.com',
     phoneIntl: '+201063434286',
     whatsapp: '201063434286',
     gmtwebUrl: 'https://www.facebook.com/profile.php?id=100090592885243&locale=ar_AR'
@@ -55,6 +55,13 @@
       vision_text: 'To become Egypt’s most trusted gateway for quality medical supplies, global healthcare partnerships, and regulatory excellence.',
       mission_title: 'Our Mission',
       mission_text: 'To deliver reliable medical supply solutions and expert regulatory guidance that simplify market access, ensure regulatory compliance, strengthen business partnerships, and contribute to better healthcare outcomes.',
+      exp_kicker: 'Regulatory Leadership',
+      exp_title: '14 Years of Regulatory Affairs Experience',
+      exp_text: "Professional leadership experience gained through 14 years of work within Egypt's pharmaceutical and medical device regulatory environment, including experience with the Egyptian Drug Authority (EDA).",
+      exp_badge_sub: 'Years Experience',
+      exp_tag1: 'EDA Experience',
+      exp_tag2: 'Medical Devices',
+      exp_tag3: 'Pharmaceutical Sector',
 
       services_kicker: 'What We Do?',
       services_title: 'Integrated Supply & Regulatory Services',
@@ -147,10 +154,10 @@
       lbl_msg: 'Message *',
       ph_msg: 'Tell us about your products, regulatory needs, or supply requirements...',
       err_msg: 'Please write a short message (at least 3 characters).',
-      btn_send: 'Send via WhatsApp',
-      ok_title: 'Almost done! Press Send in WhatsApp.',
-      ok_sub: 'Your details are ready in a WhatsApp chat. If it did not open automatically, click the button below or email info@gyroecdis.com.',
-      wa_open_btn: 'Open WhatsApp Message',
+      btn_send: 'Send via Email',
+      ok_title: 'Your message is ready for Info@Gyroecdis.com.',
+      ok_sub: 'Your email client should open with the pre-filled inquiry. If not, click below or reach us on WhatsApp.',
+      wa_open_btn: 'Open Email to Info@Gyroecdis.com',
       wa_header: 'New Inquiry — GyroECDIS Website',
 
       info_title: 'Direct Contact',
@@ -233,6 +240,13 @@
       vision_text: 'أن نصبح البوابة الأكثر موثوقية في مصر للمستلزمات الطبية عالية الجودة، والشراكات الصحية العالمية، والتميّز التنظيمي.',
       mission_title: 'رسالتنا',
       mission_text: 'تقديم حلول إمداد طبي موثوقة وإرشاد تنظيمي متخصص يبسّط دخول السوق، ويضمن الامتثال للوائح، ويعزز الشراكات، ويسهم في نتائج رعاية صحية أفضل.',
+      exp_kicker: 'القيادة والخبرة التنظيمية',
+      exp_title: '14 عاماً من الخبرة في الشؤون التنظيمية',
+      exp_text: 'خبرة قيادية ومهنية مكتسبة من خلال 14 عاماً من العمل داخل بيئة التنظيم الدوائي والأجهزة الطبية في مصر، بما يشمل الخبرة العملية مع هيئة الدواء المصرية (EDA).',
+      exp_badge_sub: 'عاماً من الخبرة',
+      exp_tag1: 'خبرة هيئة الدواء EDA',
+      exp_tag2: 'الأجهزة الطبية',
+      exp_tag3: 'القطاع الدوائي',
 
       services_kicker: 'ماذا نقدم؟',
       services_title: 'خدمات متكاملة للتوريد والشؤون التنظيمية',
@@ -325,10 +339,10 @@
       lbl_msg: 'الرسالة *',
       ph_msg: 'أخبرنا عن منتجاتك أو احتياجات التسجيل والتوريد...',
       err_msg: 'يرجى كتابة رسالة مختصرة (3 أحرف على الأقل).',
-      btn_send: 'إرسال عبر واتساب',
-      ok_title: 'خطوة أخيرة! اضغط إرسال في واتساب.',
-      ok_sub: 'بياناتك جاهزة في محادثة واتساب. إذا لم تفتح تلقائياً، اضغط الزر بالأسفل أو راسلنا على info@gyroecdis.com.',
-      wa_open_btn: 'فتح رسالة واتساب',
+      btn_send: 'إرسال عبر البريد الإلكتروني',
+      ok_title: 'رسالتك جاهزة للإرسال إلى Info@Gyroecdis.com.',
+      ok_sub: 'سيفتح تطبيق البريد الإلكتروني تلقائياً برسالتك جاهزة. إذا لم يفتح اضغط الزر بالأسفل أو تواصل عبر واتساب.',
+      wa_open_btn: 'فتح البريد إلى Info@Gyroecdis.com',
       wa_header: 'استفسار جديد — موقع GyroECDIS',
 
       info_title: 'بيانات التواصل المباشر',
@@ -411,6 +425,13 @@
       vision_text: '成为埃及最值得信赖的高品质医疗物资供应、全球医疗合作与卓越法规服务门户。',
       mission_title: '企业使命',
       mission_text: '提供可靠的医疗供应方案与专业法规指导，简化市场准入，确保法规合规，巩固商业合作并提升医疗健康成果。',
+      exp_kicker: '法规事务领导力',
+      exp_title: '14年法规事务专业经验',
+      exp_text: '拥有在埃及药品与医疗器械监管环境中长达14年的专业领导经验，包括与埃及药品管理局（EDA）直接协作的实战经验。',
+      exp_badge_sub: '年行业经验',
+      exp_tag1: 'EDA 实务经验',
+      exp_tag2: '医疗器械',
+      exp_tag3: '医药监管',
 
       services_kicker: '核心业务',
       services_title: '一体化供应与法规服务',
@@ -503,10 +524,10 @@
       lbl_msg: '咨询内容 *',
       ph_msg: '请简述您的产品、注册或采购需求...',
       err_msg: '请填写至少 3 个字符的咨询内容。',
-      btn_send: '通过 WhatsApp 发送',
-      ok_title: '最后一步！请在 WhatsApp 中点击发送。',
-      ok_sub: '您的信息已填入 WhatsApp 对话框。如未自动打开，请点击下方按钮或发送邮件至 info@gyroecdis.com。',
-      wa_open_btn: '打开 WhatsApp 消息',
+      btn_send: '通过电子邮件发送',
+      ok_title: '您的邮件已准备发送至 Info@Gyroecdis.com。',
+      ok_sub: '邮件客户端应自动打开并填入内容。如未打开，请点击下方按钮或通过 WhatsApp 联系我们。',
+      wa_open_btn: '打开邮件至 Info@Gyroecdis.com',
       wa_header: '新咨询 — GyroECDIS 官网',
 
       info_title: '直接联系方式',
@@ -541,6 +562,564 @@
       srv_cta_desc: '联系开罗法规与全球供应团队，获取定制化的市场准入方案。',
       srv_cta_btn: '申请服务方案',
       srv_all_label: '服务'
+    },
+
+    fr: {
+      page_title: 'GyroECDIS Med Global Supply | Approvisionnement mondial. Expertise locale.',
+      skip_link: 'Aller au contenu principal',
+      brand_sub: 'Med Global Supply',
+      nav_home: 'Accueil',
+      nav_about: 'À propos',
+      nav_supplies: 'Fournitures médicales',
+      nav_regulatory: 'Affaires réglementaires',
+      nav_expertise: 'Notre expertise',
+      nav_contact: 'Contact',
+      nav_cta: 'Nous contacter',
+      aria_search: 'Rechercher sur le site',
+      aria_theme: 'Basculer le mode sombre',
+      aria_menu: 'Ouvrir le menu',
+      aria_top: 'Retour en haut',
+
+      hero_eyebrow: 'GYROECDIS MED GLOBAL SUPPLY',
+      hero_title_1: 'Approvisionnement mondial.',
+      hero_title_2: 'Expertise locale.',
+      hero_subtitle: 'Des solutions intégrées d’approvisionnement médical et de conseil réglementaire reliant les fabricants mondiaux au marché égyptien de la santé.',
+      hero_cta_1: 'Nos services',
+      hero_cta_2: 'À propos',
+
+      q1_title: 'Sourcing & Importation',
+      q1_desc: 'Fournitures médicales de qualité issues de fabricants rigoureusement sélectionnés.',
+      q2_title: 'Enregistrement produits',
+      q2_desc: 'Accompagnement complet pour les soumissions auprès de l’Autorité égyptienne du médicament (EDA).',
+      q3_title: 'Licences & Autorisations',
+      q3_desc: 'Un guidage clair à chaque étape réglementaire requise.',
+      q4_title: 'Conseil réglementaire',
+      q4_desc: 'Des conseils pratiques pour maintenir votre activité conforme.',
+
+      about_kicker: 'À propos',
+      about_title: 'Relier les fabricants mondiaux au marché égyptien de la santé',
+      about_p1: 'GYROECDIS MED GLOBAL SUPPLY relie les fabricants médicaux mondiaux au marché égyptien de la santé.',
+      about_p2: 'Nous combinons l’importation de fournitures médicales et le sourcing international avec un conseil réglementaire spécialisé pour simplifier l’accès au marché.',
+      about_p3: 'Grâce à notre compréhension du secteur de la santé et du cadre réglementaire, nous aidons les fabricants internationaux et les entreprises locales à bâtir des partenariats fiables.',
+      about_btn: 'Explorer les affaires réglementaires',
+      about_btn2: 'Devenir partenaire',
+      badge_line1: 'Réglementaire • Importation • Distribution',
+      badge_line2: 'Le Caire, Égypte — Passerelle mondiale',
+
+      vision_title: 'Notre vision',
+      vision_text: 'Devenir la passerelle la plus fiable d’Égypte pour les fournitures médicales de qualité, les partenariats mondiaux et l’excellence réglementaire.',
+      mission_title: 'Notre mission',
+      mission_text: 'Fournir des solutions d’approvisionnement fiables et un accompagnement réglementaire expert qui simplifient l’accès au marché et renforcent la conformité.',
+
+      exp_kicker: 'Leadership réglementaire',
+      exp_title: '14 ans d’expérience en affaires réglementaires',
+      exp_text: 'Une expérience de leadership professionnel acquise au cours de 14 années dans l’environnement réglementaire pharmaceutique et des dispositifs médicaux en Égypte, incluant une expérience auprès de l’Autorité égyptienne du médicament (EDA).',
+      exp_badge_sub: 'Ans d’expérience',
+      exp_tag1: 'Expérience EDA',
+      exp_tag2: 'Dispositifs médicaux',
+      exp_tag3: 'Secteur pharmaceutique',
+
+      services_kicker: 'Nos services',
+      services_title: 'Services intégrés d’approvisionnement et réglementaires',
+      services_lead: 'Ouvrez chaque page de service pour découvrir son périmètre complet, ses étapes et ses livrables.',
+      services_cta: 'Demander une consultation',
+      explore_service: 'Ouvrir la page',
+
+      srv1_title: 'Sourcing mondial & Importation',
+      srv1_short: 'Connecter le marché égyptien à des dispositifs et produits de santé de qualité auprès de fabricants internationaux sélectionnés.',
+      srv2_title: 'Enregistrement de produits',
+      srv2_short: 'Support complet pour l’enregistrement des dispositifs médicaux et les dossiers EDA.',
+      srv3_title: 'Licences & Autorisations réglementaires',
+      srv3_short: 'Accompagnement dans les exigences de licences, procédures réglementaires et autorisations.',
+      srv4_title: 'Conseil réglementaire',
+      srv4_short: 'Stratégies réglementaires pratiques, documentation technique et conformité pour le marché égyptien.',
+
+      sup_kicker: 'Fournitures médicales',
+      sup_title: 'Catégories de produits',
+      sup_lead: 'Dispositifs médicaux, consommables hospitaliers et logistique chaîne du froid adaptés aux établissements égyptiens.',
+      flt_all: 'Tous',
+      flt_cons: 'Consommables',
+      flt_dev: 'Réanimation & Appareils',
+      flt_surg: 'Chirurgie & Perfusion',
+      flt_log: 'Logistique',
+
+      reg_kicker: 'Affaires réglementaires',
+      reg_title: 'Un parcours clair face aux exigences de l’EDA',
+      reg_desc: 'Entrer sur le secteur médical réglementé égyptien exige des dossiers techniques structurés et un suivi proactif auprès des autorités.',
+      reg_tag1: 'Soumissions EDA',
+      reg_tag2: 'Revue technique',
+      reg_tag3: 'Licences d’import',
+      reg_tag4: 'Conseil conformité',
+      reg_btn: 'Voir la page Enregistrement',
+
+      step1_t: 'Analyse d’écarts',
+      step1_d: 'Évaluation de la classification produit, des certificats fabricant et des prérequis d’entrée en Égypte.',
+      step2_t: 'Dossier technique',
+      step2_d: 'Préparation, vérification et structuration des fichiers techniques selon les directives EDA.',
+      step3_t: 'Soumission & Suivi',
+      step3_d: 'Gestion des dépôts sur les portails officiels, réponses techniques et reporting transparent.',
+      step4_t: 'Autorisation & Accès',
+      step4_d: 'Accompagnement des approbations finales, préparation à l’importation et déploiement local.',
+
+      why_kicker: 'Notre expertise',
+      why_title: 'Pourquoi GyroECDIS ?',
+      why_lead: 'Fondé sur la conformité, des partenariats mondiaux directs et une exécution concrète à chaque étape.',
+      w1_t: 'Un partenaire stratégique unique',
+      w1_d: 'Approvisionnement médical et conseil réglementaire réunis sous un même toit.',
+      w1_tag: 'Intégration complète',
+      w2_t: 'La conformité avant tout',
+      w2_d: 'La maîtrise réglementaire et la conformité sont au cœur de chacune de nos actions.',
+      w3_t: 'Transparence',
+      w3_d: 'Communication claire, conseils professionnels et soutien fiable à chaque étape.',
+      w4_t: 'Connexions mondiales',
+      w4_d: 'Créer des ponts entre fabricants internationaux et opportunités locales de santé.',
+
+      test_kicker: 'Témoignages',
+      test_title: 'Perspectives de confiance',
+      test_lead: 'Comment les fabricants internationaux et acteurs de santé apprécient notre approche structurée.',
+      t1_quote: 'Leur gestion rigoureuse de notre dossier technique et le suivi EDA ont offert à notre équipe export une visibilité totale.',
+      t1_name: 'Directeur Export',
+      t1_role: 'Fabricant européen de dispositifs médicaux',
+      t2_quote: 'Réunir sourcing mondial et conseil réglementaire au même endroit a raccourci notre cycle de planification.',
+      t2_name: 'Responsable de zone',
+      t2_role: 'Partenaire fournitures chirurgicales Asie-Pacifique',
+      t3_quote: 'Communication claire, contrôles de conformité fiables et coordination de livraison adaptée aux hôpitaux.',
+      t3_name: 'Responsable Achats',
+      t3_role: 'Groupe hospitalier privé, Le Caire',
+
+      faq_kicker: 'FAQ',
+      faq_title: 'Questions fréquentes',
+      faq_lead: 'Réponses rapides sur l’importation médicale, l’enregistrement EDA, les licences et les partenariats.',
+      faq_btn: 'Poser une question',
+
+      cnt_kicker: 'Contact',
+      cnt_title: 'Lancez votre accès au marché',
+      cnt_lead: 'Contactez notre équipe du Caire pour toute demande de sourcing, d’enregistrement EDA ou de partenariat.',
+      form_title: 'Envoyer une demande',
+      form_sub: 'Vos informations sont envoyées directement à Info@Gyroecdis.com.',
+      lbl_name: 'Nom complet *',
+      ph_name: 'ex. Dr. Marc Laurent',
+      err_name: 'Veuillez saisir votre nom complet.',
+      lbl_contact: 'E-mail ou téléphone *',
+      ph_contact: 'nom@entreprise.com ou +20...',
+      err_contact: 'Veuillez saisir une adresse e-mail ou un numéro valide.',
+      lbl_company: 'Société / Organisation',
+      ph_company: 'Nom du fabricant ou distributeur',
+      lbl_service: 'Service souhaité',
+      opt_general: 'Demande de partenariat général',
+      lbl_msg: 'Message *',
+      ph_msg: 'Présentez vos produits, besoins réglementaires ou d’approvisionnement...',
+      err_msg: 'Veuillez écrire un message (au moins 3 caractères).',
+      btn_send: 'Envoyer par e-mail',
+      ok_title: 'Votre message est prêt pour Info@Gyroecdis.com.',
+      ok_sub: 'Votre client e-mail devrait s’ouvrir avec le message pré-rempli. Sinon, cliquez ci-dessous ou contactez-nous via WhatsApp.',
+      wa_open_btn: 'Envoyer à Info@Gyroecdis.com',
+      wa_header: 'Nouvelle demande — Site GyroECDIS',
+
+      info_title: 'Contact direct',
+      info_sub: 'Basé au Caire — connecter les fabricants mondiaux à l’écosystème de santé égyptien.',
+      info_addr_lbl: 'Bureau du Caire',
+      info_addr: '11e étage, 6056 Bât. 6, Al-Me\'raj – Zahraa El Maadi, Le Caire, Égypte',
+      info_email_lbl: 'E-mail',
+      info_phone_lbl: 'Téléphone / WhatsApp',
+      info_hours_lbl: 'Horaires',
+      info_hours: 'Dimanche – Jeudi, 9h00 – 17h00 (EET)',
+      btn_whatsapp: 'Discuter sur WhatsApp',
+
+      footer_desc: 'Approvisionnement mondial. Expertise locale. Relier les fabricants médicaux internationaux au marché égyptien en toute conformité.',
+      ft_quick: 'Liens rapides',
+      ft_services: 'Nos services',
+      ft_contact: 'Contact',
+      ft_rights: 'Tous droits réservés.',
+      designed_by_prefix: 'Conçu par',
+
+      search_title: 'Rechercher services, produits et FAQ',
+      search_ph: 'Mots-clés : EDA, sourcing, gants, licence...',
+      search_empty: 'Aucun résultat trouvé. Essayez un autre mot-clé.',
+      btn_prev: 'Préc.',
+      btn_next: 'Suiv.',
+
+      srv_back_home: 'Retour à l’accueil',
+      srv_scope_title: 'Périmètre du service',
+      srv_process_title: 'Notre méthodologie',
+      srv_deliverables_title: 'Livrables clés',
+      srv_related_title: 'Découvrir nos autres services',
+      srv_cta_title: 'Prêt à discuter de ce service ?',
+      srv_cta_desc: 'Échangez avec nos spécialistes réglementaires et supply chain au Caire.',
+      srv_cta_btn: 'Demander une proposition',
+      srv_all_label: 'Services'
+    },
+
+    de: {
+      page_title: 'GyroECDIS Med Global Supply | Globale Versorgung. Lokale Expertise.',
+      skip_link: 'Zum Hauptinhalt springen',
+      brand_sub: 'Med Global Supply',
+      nav_home: 'Startseite',
+      nav_about: 'Über uns',
+      nav_supplies: 'Medizinprodukte',
+      nav_regulatory: 'Regulatory Affairs',
+      nav_expertise: 'Unsere Expertise',
+      nav_contact: 'Kontakt',
+      nav_cta: 'Kontakt aufnehmen',
+      aria_search: 'Website durchsuchen',
+      aria_theme: 'Dunkelmodus umschalten',
+      aria_menu: 'Menü öffnen',
+      aria_top: 'Nach oben',
+
+      hero_eyebrow: 'GYROECDIS MED GLOBAL SUPPLY',
+      hero_title_1: 'Globale Versorgung.',
+      hero_title_2: 'Lokale Expertise.',
+      hero_subtitle: 'Integrierte medizinische Liefer- und Zulassungslösungen, die internationale Hersteller mit dem ägyptischen Gesundheitsmarkt verbinden.',
+      hero_cta_1: 'Unsere Leistungen',
+      hero_cta_2: 'Über uns',
+
+      q1_title: 'Sourcing & Import',
+      q1_desc: 'Hochwertige Medizinprodukte von sorgfältig ausgewählten Herstellern.',
+      q2_title: 'Produktregistrierung',
+      q2_desc: 'Rundum-Betreuung für Einreichungen bei der ägyptischen Arzneimittelbehörde (EDA).',
+      q3_title: 'Lizenzen & Zulassungen',
+      q3_desc: 'Klare Begleitung durch jeden erforderlichen Genehmigungsschritt.',
+      q4_title: 'Regulatory Consulting',
+      q4_desc: 'Praxisnahe Beratung für dauerhafte regulatorische Konformität.',
+
+      about_kicker: 'Über uns',
+      about_title: 'Brücke zwischen globalen Herstellern und Ägyptens Gesundheitsmarkt',
+      about_p1: 'GYROECDIS MED GLOBAL SUPPLY verbindet internationale Medizinproduktehersteller mit dem ägyptischen Gesundheitsmarkt.',
+      about_p2: 'Wir vereinen medizinischen Import und globales Sourcing mit spezialisierter Zulassungsberatung für einen reibungslosen Markteintritt.',
+      about_p3: 'Mit fundiertem Verständnis der Gesundheitsbranche und Regulierungslandschaft unterstützen wir Hersteller und lokale Partner beim Aufbau verlässlicher Kooperationen.',
+      about_btn: 'Regulatory Affairs entdecken',
+      about_btn2: 'Partner werden',
+      badge_line1: 'Regulierung • Import • Distribution',
+      badge_line2: 'Kairo, Ägypten — Globales Tor',
+
+      vision_title: 'Unsere Vision',
+      vision_text: 'Ägyptens vertrauenswürdigstes Tor für hochwertige Medizinprodukte, globale Gesundheitspartnerschaften und regulatorische Exzellenz zu werden.',
+      mission_title: 'Unsere Mission',
+      mission_text: 'Zuverlässige Lieferlösungen und fachkundige Zulassungsberatung bereitzustellen, um Marktzugang, Compliance und Partnerschaften zu stärken.',
+
+      exp_kicker: 'Regulatorische Führung',
+      exp_title: '14 Jahre Erfahrung in Regulatory Affairs',
+      exp_text: 'Professionelle Führungserfahrung aus 14 Jahren Tätigkeit im ägyptischen Regulierungs­umfeld für Arzneimittel und Medizinprodukte, einschließlich Erfahrung mit der Egyptian Drug Authority (EDA).',
+      exp_badge_sub: 'Jahre Erfahrung',
+      exp_tag1: 'EDA-Erfahrung',
+      exp_tag2: 'Medizinprodukte',
+      exp_tag3: 'Pharmaregulierung',
+
+      services_kicker: 'Leistungen',
+      services_title: 'Integrierte Liefer- & Regulierungsleistungen',
+      services_lead: 'Öffnen Sie eine Leistungsseite für vollständigen Umfang, Abläufe und Ergebnisse.',
+      services_cta: 'Beratung anfragen',
+      explore_service: 'Leistungsseite öffnen',
+
+      srv1_title: 'Globales Sourcing & Import',
+      srv1_short: 'Verbindung des ägyptischen Gesundheitsmarktes mit hochwertigen Medizinprodukten ausgewählter internationaler Hersteller.',
+      srv2_title: 'Produktregistrierung',
+      srv2_short: 'Umfassende Unterstützung für Medizinprodukteregistrierung und EDA-Einreichungen.',
+      srv3_title: 'Lizenzen & Behördengenehmigungen',
+      srv3_short: 'Begleitung durch alle relevanten Lizenzanforderungen, Verfahren und Genehmigungsprozesse.',
+      srv4_title: 'Regulatory Consulting',
+      srv4_short: 'Praxisnahe Zulassungsstrategien, technische Dokumentation und Compliance-Beratung für Ägypten.',
+
+      sup_kicker: 'Medizinprodukte',
+      sup_title: 'Produktkategorien',
+      sup_lead: 'Qualitätsgeprüfte Medizinprodukte, Klinikverbrauchsmaterialien und Kühlkettenlogistik für ägyptische Einrichtungen.',
+      flt_all: 'Alle',
+      flt_cons: 'Verbrauchsmaterial',
+      flt_dev: 'Intensiv & Geräte',
+      flt_surg: 'Chirurgie & IV',
+      flt_log: 'Logistik',
+
+      reg_kicker: 'Regulatory Affairs',
+      reg_title: 'Klare Wege durch die Anforderungen der EDA',
+      reg_desc: 'Der Eintritt in Ägyptens regulierten Medizinsektor erfordert strukturierte technische Dossiers und proaktive Behördenbegleitung.',
+      reg_tag1: 'EDA-Einreichungen',
+      reg_tag2: 'Technische Prüfung',
+      reg_tag3: 'Importlizenzen',
+      reg_tag4: 'Compliance-Beratung',
+      reg_btn: 'Zur Registrierungsseite',
+
+      step1_t: 'Gap-Analyse',
+      step1_d: 'Prüfung von Produktklassifizierung, Herstellerzertifikaten und Markteintrittsvoraussetzungen.',
+      step2_t: 'Technisches Dossier',
+      step2_d: 'Erstellung, Prüfung und Strukturierung technischer Unterlagen gemäß EDA-Richtlinien.',
+      step3_t: 'Einreichung & Tracking',
+      step3_d: 'Portal-Einreichung, Klärung technischer Rückfragen und transparentes Status-Reporting.',
+      step4_t: 'Zulassung & Markteintritt',
+      step4_d: 'Unterstützung bis zur finalen Genehmigung, Importbereitschaft und lokalen Distribution.',
+
+      why_kicker: 'Unsere Expertise',
+      why_title: 'Warum GyroECDIS?',
+      why_lead: 'Gegründet auf Compliance-Integrität, globalen Partnerschaften und praktischer Umsetzung.',
+      w1_t: 'Ein strategischer Partner',
+      w1_d: 'Medizinische Versorgung und Zulassungsberatung unter einem Dach.',
+      w1_tag: 'End-to-End-Integration',
+      w2_t: 'Compliance zuerst',
+      w2_d: 'Regulatorisches Verständnis und Konformität stehen im Mittelpunkt unseres Handelns.',
+      w3_t: 'Transparenz',
+      w3_d: 'Klare Kommunikation, professionelle Begleitung und verlässlicher Support in jeder Phase.',
+      w4_t: 'Globale Verbindungen',
+      w4_d: 'Brücken zwischen internationalen Herstellern und lokalen Marktchancen.',
+
+      test_kicker: 'Partnerstimmen',
+      test_title: 'Vertrauenswürdige Perspektiven',
+      test_lead: 'Wie internationale Hersteller und Gesundheitsbetriebe unseren strukturierten Ansatz schätzen.',
+      t1_quote: 'Die strukturierte Bearbeitung unseres Dossiers und das EDA-Tracking gaben unserem Exportteam volle Transparenz.',
+      t1_name: 'Exportleiter',
+      t1_role: 'Europäischer Medizinproduktehersteller',
+      t2_quote: 'Sourcing und Zulassungsberatung aus einer Hand haben unsere Planungszeit deutlich verkürzt.',
+      t2_name: 'Regionaler Channel Manager',
+      t2_role: 'Partner für Chirurgiebedarf, Asien-Pazifik',
+      t3_quote: 'Klare Kommunikation, zuverlässige Compliance-Prüfung und pünktliche Lieferkoordination für Krankenhäuser.',
+      t3_name: 'Einkaufsleitung',
+      t3_role: 'Private Gesundheitsgruppe, Kairo',
+
+      faq_kicker: 'FAQ',
+      faq_title: 'Häufig gestellte Fragen',
+      faq_lead: 'Kurze Antworten zu Import, EDA-Registrierung, Lizenzen und internationalen Partnerschaften.',
+      faq_btn: 'Team fragen',
+
+      cnt_kicker: 'Kontakt',
+      cnt_title: 'Starten Sie Ihren Markteintritt',
+      cnt_lead: 'Erreichen Sie unser Team in Kairo für Sourcing, EDA-Registrierung oder Partnerschaftsanfragen.',
+      form_title: 'Anfrage senden',
+      form_sub: 'Ihre Anfrage wird direkt an Info@Gyroecdis.com übermittelt.',
+      lbl_name: 'Vollständiger Name *',
+      ph_name: 'z. B. Dr. Lukas Weber',
+      err_name: 'Bitte geben Sie Ihren Namen ein.',
+      lbl_contact: 'E-Mail oder Telefon *',
+      ph_contact: 'name@firma.de oder +20...',
+      err_contact: 'Bitte geben Sie eine gültige E-Mail oder Telefonnummer ein.',
+      lbl_company: 'Unternehmen / Organisation',
+      ph_company: 'Name des Herstellers oder Händlers',
+      lbl_service: 'Gewünschte Leistung',
+      opt_general: 'Allgemeine Partnerschaftsanfrage',
+      lbl_msg: 'Nachricht *',
+      ph_msg: 'Beschreiben Sie Ihre Produkte, Zulassungs- oder Lieferanforderungen...',
+      err_msg: 'Bitte schreiben Sie eine kurze Nachricht (mind. 3 Zeichen).',
+      btn_send: 'Per E-Mail senden',
+      ok_title: 'Ihre Nachricht für Info@Gyroecdis.com ist bereit.',
+      ok_sub: 'Ihr E-Mail-Programm sollte sich mit der ausgefüllten Nachricht öffnen. Falls nicht, klicken Sie unten oder nutzen Sie WhatsApp.',
+      wa_open_btn: 'E-Mail an Info@Gyroecdis.com öffnen',
+      wa_header: 'Neue Anfrage — GyroECDIS Website',
+
+      info_title: 'Direkter Kontakt',
+      info_sub: 'Hauptsitz in Kairo — wir verbinden globale Hersteller mit Ägyptens Gesundheitssektor.',
+      info_addr_lbl: 'Büro Kairo',
+      info_addr: '11. Etage, 6056 Geb. 6, Al-Me\'raj – Zahraa El Maadi, Kairo, Ägypten',
+      info_email_lbl: 'E-Mail',
+      info_phone_lbl: 'Telefon / WhatsApp',
+      info_hours_lbl: 'Geschäftszeiten',
+      info_hours: 'Sonntag – Donnerstag, 9:00 – 17:00 Uhr (EET)',
+      btn_whatsapp: 'Per WhatsApp chatten',
+
+      footer_desc: 'Globale Versorgung. Lokale Expertise. Wir verbinden internationale Medizinproduktehersteller konform mit dem ägyptischen Markt.',
+      ft_quick: 'Schnelllinks',
+      ft_services: 'Unsere Leistungen',
+      ft_contact: 'Kontakt',
+      ft_rights: 'Alle Rechte vorbehalten.',
+      designed_by_prefix: 'Erstellt von',
+
+      search_title: 'Leistungen, Produkte & FAQ durchsuchen',
+      search_ph: 'Stichworte: EDA, Sourcing, Handschuhe, Lizenz...',
+      search_empty: 'Keine passenden Ergebnisse gefunden.',
+      btn_prev: 'Zurück',
+      btn_next: 'Weiter',
+
+      srv_back_home: 'Zur Startseite',
+      srv_scope_title: 'Leistungsumfang',
+      srv_process_title: 'Umsetzungsprozess',
+      srv_deliverables_title: 'Zentrale Ergebnisse',
+      srv_related_title: 'Weitere Leistungen entdecken',
+      srv_cta_title: 'Bereit für diese Leistung?',
+      srv_cta_desc: 'Kontaktieren Sie unsere Regulatory- und Supply-Chain-Experten in Kairo.',
+      srv_cta_btn: 'Angebot anfragen',
+      srv_all_label: 'Leistungen'
+    },
+
+    it: {
+      page_title: 'GyroECDIS Med Global Supply | Fornitura globale. Esperienza locale.',
+      skip_link: 'Vai al contenuto principale',
+      brand_sub: 'Med Global Supply',
+      nav_home: 'Home',
+      nav_about: 'Chi siamo',
+      nav_supplies: 'Forniture mediche',
+      nav_regulatory: 'Affari regolatori',
+      nav_expertise: 'La nostra esperienza',
+      nav_contact: 'Contatti',
+      nav_cta: 'Contattaci',
+      aria_search: 'Cerca nel sito',
+      aria_theme: 'Attiva/disattiva modalità scura',
+      aria_menu: 'Apri il menu',
+      aria_top: 'Torna su',
+
+      hero_eyebrow: 'GYROECDIS MED GLOBAL SUPPLY',
+      hero_title_1: 'Fornitura globale.',
+      hero_title_2: 'Esperienza locale.',
+      hero_subtitle: 'Soluzioni integrate di fornitura medica e consulenza regolatoria che collegano i produttori globali al mercato sanitario egiziano.',
+      hero_cta_1: 'I nostri servizi',
+      hero_cta_2: 'Chi siamo',
+
+      q1_title: 'Sourcing & Importazione',
+      q1_desc: 'Forniture mediche di qualità da produttori internazionali selezionati.',
+      q2_title: 'Registrazione prodotti',
+      q2_desc: 'Supporto completo per le pratiche presso l’Autorità Egiziana del Farmaco (EDA).',
+      q3_title: 'Licenze & Approvazioni',
+      q3_desc: 'Guida chiara in ogni fase autorizzativa richiesta.',
+      q4_title: 'Consulenza regolatoria',
+      q4_desc: 'Consigli pratici per mantenere la tua azienda conforme.',
+
+      about_kicker: 'Chi siamo',
+      about_title: 'Il ponte tra i produttori globali e la sanità egiziana',
+      about_p1: 'GYROECDIS MED GLOBAL SUPPLY collega i produttori medici globali con il mercato sanitario egiziano.',
+      about_p2: 'Integriamo importazione di forniture mediche e sourcing globale con consulenza regolatoria specializzata per semplificare l’accesso al mercato.',
+      about_p3: 'Grazie alla nostra conoscenza del settore sanitario e normativo, aiutiamo aziende internazionali e locali a costruire partnership solide.',
+      about_btn: 'Esplora gli affari regolatori',
+      about_btn2: 'Diventa partner',
+      badge_line1: 'Regolatorio • Importazione • Distribuzione',
+      badge_line2: 'Il Cairo, Egitto — Porta globale',
+
+      vision_title: 'La nostra visione',
+      vision_text: 'Diventare la porta più affidabile d’Egitto per forniture mediche di qualità, partnership globali ed eccellenza regolatoria.',
+      mission_title: 'La nostra missione',
+      mission_text: 'Offrire soluzioni di fornitura affidabili e consulenza regolatoria esperta che semplificano l’accesso al mercato e garantiscono conformità.',
+
+      exp_kicker: 'Leadership regolatoria',
+      exp_title: '14 anni di esperienza negli affari regolatori',
+      exp_text: 'Esperienza di leadership professionale maturata in 14 anni nel contesto regolatorio farmaceutico e dei dispositivi medici in Egitto, inclusa esperienza diretta con l’Egyptian Drug Authority (EDA).',
+      exp_badge_sub: 'Anni di esperienza',
+      exp_tag1: 'Esperienza EDA',
+      exp_tag2: 'Dispositivi medici',
+      exp_tag3: 'Settore farmaceutico',
+
+      services_kicker: 'Cosa facciamo',
+      services_title: 'Servizi integrati di fornitura e regolatori',
+      services_lead: 'Apri ogni pagina servizio per visualizzare ambito completo, passaggi e risultati.',
+      services_cta: 'Richiedi consulenza',
+      explore_service: 'Apri pagina servizio',
+
+      srv1_title: 'Sourcing globale & Importazione',
+      srv1_short: 'Connettiamo la sanità egiziana con dispositivi medici di qualità da produttori internazionali selezionati.',
+      srv2_title: 'Registrazione prodotti',
+      srv2_short: 'Supporto completo per la registrazione di dispositivi medici e le pratiche EDA.',
+      srv3_title: 'Licenze & Approvazioni regolatorie',
+      srv3_short: 'Supporto nelle procedure di licenza, adempimenti normativi e iter di approvazione.',
+      srv4_title: 'Consulenza regolatoria',
+      srv4_short: 'Strategie regolatorie concrete, documentazione tecnica e conformità per il mercato egiziano.',
+
+      sup_kicker: 'Forniture mediche',
+      sup_title: 'Categorie di prodotto',
+      sup_lead: 'Dispositivi medici, materiali di consumo ospedalieri e logistica del freddo per le strutture sanitarie in Egitto.',
+      flt_all: 'Tutti',
+      flt_cons: 'Consumabili',
+      flt_dev: 'Terapia intensiva & Dispositivi',
+      flt_surg: 'Chirurgia & IV',
+      flt_log: 'Logistica',
+
+      reg_kicker: 'Affari regolatori',
+      reg_title: 'Percorsi chiari attraverso i requisiti EDA',
+      reg_desc: 'Entrare nel settore medico regolamentato egiziano richiede dossier tecnici strutturati e follow-up costante presso le autorità.',
+      reg_tag1: 'Pratiche EDA',
+      reg_tag2: 'Revisione tecnica',
+      reg_tag3: 'Licenze import',
+      reg_tag4: 'Consulenza conformità',
+      reg_btn: 'Vai alla pagina Registrazione',
+
+      step1_t: 'Analisi preliminare',
+      step1_d: 'Valutazione di classificazione del prodotto, certificati del produttore e requisiti di ingresso.',
+      step2_t: 'Dossier tecnico',
+      step2_d: 'Preparazione, verifica e organizzazione dei file tecnici secondo le linee guida EDA.',
+      step3_t: 'Invio & Monitoraggio',
+      step3_d: 'Gestione delle pratiche sul portale ufficiale, chiarimenti tecnici e aggiornamenti trasparenti.',
+      step4_t: 'Approvazione & Accesso',
+      step4_d: 'Supporto fino alle autorizzazioni finali, prontezza all’importazione e distribuzione locale.',
+
+      why_kicker: 'La nostra esperienza',
+      why_title: 'Perché GyroECDIS?',
+      why_lead: 'Basati su integrità regolatoria, partnership globali dirette ed esecuzione concreta.',
+      w1_t: 'Un unico partner strategico',
+      w1_d: 'Fornitura medica e consulenza regolatoria sotto lo stesso tetto.',
+      w1_tag: 'Integrazione completa',
+      w2_t: 'Conformità al primo posto',
+      w2_d: 'Competenza normativa e conformità sono al centro di ogni nostra attività.',
+      w3_t: 'Trasparenza',
+      w3_d: 'Comunicazione chiara, guida professionale e supporto affidabile in ogni fase.',
+      w4_t: 'Connessioni globali',
+      w4_d: 'Costruiamo ponti tra produttori internazionali e opportunità sanitarie locali.',
+
+      test_kicker: 'Voce dei partner',
+      test_title: 'Prospettive di fiducia',
+      test_lead: 'Come i produttori internazionali e gli operatori sanitari valutano il nostro metodo strutturato.',
+      t1_quote: 'La gestione precisa del dossier tecnico e il follow-up EDA hanno garantito piena visibilità in ogni fase.',
+      t1_name: 'Direttore Export',
+      t1_role: 'Produttore europeo di dispositivi medici',
+      t2_quote: 'Avere sourcing globale e consulenza regolatoria in un unico partner ha ridotto tempi e passaggi.',
+      t2_name: 'Regional Channel Manager',
+      t2_role: 'Partner forniture chirurgiche Asia-Pacifico',
+      t3_quote: 'Comunicazione chiara, verifiche di conformità accurate e consegne affidabili per gli ospedali.',
+      t3_name: 'Responsabile Acquisti',
+      t3_role: 'Gruppo sanitario privato, Il Cairo',
+
+      faq_kicker: 'FAQ',
+      faq_title: 'Domande frequenti',
+      faq_lead: 'Risposte rapide su importazione medica, registrazione EDA, licenze e partnership internazionali.',
+      faq_btn: 'Chiedi al team',
+
+      cnt_kicker: 'Contatti',
+      cnt_title: 'Inizia il tuo percorso verso il mercato egiziano',
+      cnt_lead: 'Contatta il nostro team al Cairo per sourcing, registrazione EDA, licenze o partnership.',
+      form_title: 'Invia una richiesta',
+      form_sub: 'I dati vengono inviati direttamente a Info@Gyroecdis.com.',
+      lbl_name: 'Nome completo *',
+      ph_name: 'es. Dott. Luca Rossi',
+      err_name: 'Inserisci il tuo nome completo.',
+      lbl_contact: 'E-mail o telefono *',
+      ph_contact: 'nome@azienda.it o +20...',
+      err_contact: 'Inserisci un’e-mail o un numero valido.',
+      lbl_company: 'Azienda / Organizzazione',
+      ph_company: 'Nome produttore o distributore',
+      lbl_service: 'Servizio di interesse',
+      opt_general: 'Richiesta di partnership generale',
+      lbl_msg: 'Messaggio *',
+      ph_msg: 'Descrivi i tuoi prodotti o esigenze regolatorie e di fornitura...',
+      err_msg: 'Inserisci un breve messaggio (almeno 3 caratteri).',
+      btn_send: 'Invia tramite e-mail',
+      ok_title: 'Il messaggio per Info@Gyroecdis.com è pronto.',
+      ok_sub: 'Il tuo client di posta dovrebbe aprirsi con il messaggio precompilato. In alternativa clicca qui sotto o usa WhatsApp.',
+      wa_open_btn: 'Apri e-mail per Info@Gyroecdis.com',
+      wa_header: 'Nuova richiesta — Sito GyroECDIS',
+
+      info_title: 'Contatto diretto',
+      info_sub: 'Sede al Cairo — colleghiamo i produttori globali al sistema sanitario egiziano.',
+      info_addr_lbl: 'Ufficio Il Cairo',
+      info_addr: '11° Piano, 6056 Ed. 6, Al-Me\'raj – Zahraa El Maadi, Il Cairo, Egitto',
+      info_email_lbl: 'E-mail',
+      info_phone_lbl: 'Telefono / WhatsApp',
+      info_hours_lbl: 'Orari',
+      info_hours: 'Domenica – Giovedì, 9:00 – 17:00 (EET)',
+      btn_whatsapp: 'Scrivi su WhatsApp',
+
+      footer_desc: 'Fornitura globale. Esperienza locale. Colleghiamo produttori medici internazionali al mercato egiziano in piena conformità.',
+      ft_quick: 'Link rapidi',
+      ft_services: 'I nostri servizi',
+      ft_contact: 'Contatti',
+      ft_rights: 'Tutti i diritti riservati.',
+      designed_by_prefix: 'Progettato da',
+
+      search_title: 'Cerca servizi, prodotti e FAQ',
+      search_ph: 'Parole chiave: EDA, sourcing, guanti, licenza...',
+      search_empty: 'Nessun risultato trovato.',
+      btn_prev: 'Prec.',
+      btn_next: 'Succ.',
+
+      srv_back_home: 'Torna alla Home',
+      srv_scope_title: 'Ambito del servizio',
+      srv_process_title: 'Come operiamo',
+      srv_deliverables_title: 'Risultati principali',
+      srv_related_title: 'Esplora gli altri servizi',
+      srv_cta_title: 'Pronto a discutere questo servizio?',
+      srv_cta_desc: 'Contatta i nostri esperti regolatori e supply chain al Cairo.',
+      srv_cta_btn: 'Richiedi proposta',
+      srv_all_label: 'Servizi'
     }
   };
 
@@ -927,6 +1506,74 @@
     }
   ];
 
+  
+  const LANG_META = {
+    en: {
+      code: 'EN', label: 'English', dir: 'ltr',
+      flag: '<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="4"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></svg>'
+    },
+    ar: {
+      code: 'AR', label: 'العربية', dir: 'rtl',
+      flag: '<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="13.4" fill="#CE1126"/><rect y="13.3" width="60" height="13.4" fill="#FFFFFF"/><rect y="26.6" width="60" height="13.4" fill="#000000"/><path d="M30 15l2 3.5-1 4h-2l-1-4z" fill="#C09300"/><path d="M26 17.5h8l-1.5 3.5h-5z" fill="#C09300"/></svg>'
+    },
+    zh: {
+      code: 'ZH', label: '中文', dir: 'ltr',
+      flag: '<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="40" fill="#DE2910"/><polygon points="10,6 11.4,10.3 15.9,10.3 12.2,12.9 13.6,17.2 10,14.5 6.4,17.2 7.8,12.9 4.1,10.3 8.6,10.3" fill="#FFDE00"/><circle cx="20" cy="6" r="1.4" fill="#FFDE00"/><circle cx="23.5" cy="10" r="1.4" fill="#FFDE00"/><circle cx="23.5" cy="15" r="1.4" fill="#FFDE00"/><circle cx="20" cy="19" r="1.4" fill="#FFDE00"/></svg>'
+    },
+    fr: {
+      code: 'FR', label: 'Français', dir: 'ltr',
+      flag: '<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="40" fill="#002395"/><rect x="20" width="20" height="40" fill="#FFFFFF"/><rect x="40" width="20" height="40" fill="#ED2939"/></svg>'
+    },
+    de: {
+      code: 'DE', label: 'Deutsch', dir: 'ltr',
+      flag: '<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="13.4" fill="#000000"/><rect y="13.3" width="60" height="13.4" fill="#DD0000"/><rect y="26.6" width="60" height="13.4" fill="#FFCE00"/></svg>'
+    },
+    it: {
+      code: 'IT', label: 'Italiano', dir: 'ltr',
+      flag: '<svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="40" fill="#009246"/><rect x="20" width="20" height="40" fill="#FFFFFF"/><rect x="40" width="20" height="40" fill="#CE2B37"/></svg>'
+    }
+  };
+
+  function getLocalized(obj, lang) {
+    return obj[lang] || obj.en;
+  }
+
+  function renderLangDropdown(isMobile) {
+    const items = Object.entries(LANG_META).map(([key, meta]) => `
+      <li>
+        <button type="button" class="lang-dropdown-item" data-lang="${key}">
+          <span class="d-inline-flex align-items-center gap-2">
+            <span class="lang-flag">${meta.flag}</span>
+            <span>${meta.label}</span>
+          </span>
+          <span class="lang-check" aria-hidden="true">✓</span>
+        </button>
+      </li>
+    `).join('');
+    if (isMobile) {
+      return `
+        <div class="dropdown w-100 mb-3">
+          <button type="button" class="lang-dropdown-btn w-100 justify-content-between py-2 px-3 dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+            <span class="d-inline-flex align-items-center gap-2">
+              <span class="lang-flag" data-active-flag></span>
+              <span data-active-lang-label>English</span>
+            </span>
+          </button>
+          <ul class="dropdown-menu lang-dropdown-menu w-100">${items}</ul>
+        </div>
+      `;
+    }
+    return `
+      <div class="dropdown">
+        <button type="button" class="lang-dropdown-btn dropdown-toggle" id="langDropdownDesktop" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Language switcher">
+          <span class="lang-flag" data-active-flag></span>
+          <span data-active-lang-code>EN</span>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end lang-dropdown-menu" aria-labelledby="langDropdownDesktop">${items}</ul>
+      </div>
+    `;
+  }
+
   const pageType = document.body.dataset.page || 'home';
   const isHome = pageType === 'home';
   let currentLang = localStorage.getItem('gyro_lang') || 'en';
@@ -990,11 +1637,7 @@
                 <button type="button" class="nav-icon-btn" id="openSearchBtn" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search site" data-i18n-aria="aria_search">
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                 </button>
-                <div class="lang-pill-group d-none d-sm-inline-flex" role="group" aria-label="Language switcher">
-                  <button type="button" class="lang-btn" data-lang="en">EN</button>
-                  <button type="button" class="lang-btn" data-lang="ar">AR</button>
-                  <button type="button" class="lang-btn" data-lang="zh">中</button>
-                </div>
+                ${renderLangDropdown(false)}
                 <button type="button" class="nav-icon-btn" id="themeToggleBtn" aria-label="Toggle dark mode" data-i18n-aria="aria_theme">
                   <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
                   <svg class="icon-sun d-none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -1033,11 +1676,7 @@
               </ul>
             </div>
             <div>
-              <div class="lang-pill-group w-100 justify-content-center mb-3" role="group" aria-label="Language switcher mobile">
-                <button type="button" class="lang-btn flex-fill" data-lang="en">English</button>
-                <button type="button" class="lang-btn flex-fill" data-lang="ar">العربية</button>
-                <button type="button" class="lang-btn flex-fill" data-lang="zh">中文</button>
-              </div>
+              ${renderLangDropdown(true)}
               <a href="${p}#contact-us" class="btn-brand-primary gloss-btn w-100 mobile-nav-link">
                 <span data-i18n="nav_cta">Get in Touch</span>
                 <svg class="icon-dir" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -1102,7 +1741,6 @@
                 <h5 data-i18n="ft_contact">Contact Info</h5>
                 <p class="small mb-2" style="color: rgba(220,234,247,0.75);" data-i18n="info_addr"></p>
                 <p class="small mb-1"><a class="footer-link" href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
-                <p class="small mb-1"><a class="footer-link" href="mailto:Eman@gyroecdis.com">Eman@gyroecdis.com</a></p>
                 <p class="small mb-0"><a class="footer-link" href="tel:${COMPANY.phoneIntl}" dir="ltr">+20 106 343 4286</a></p>
               </div>
             </div>
@@ -1151,7 +1789,7 @@
     if (!host || !srv) return;
 
     const dict = I18N[currentLang];
-    const content = srv[currentLang];
+    const content = getLocalized(srv, currentLang);
     const allServices = Object.values(SERVICES_DATA);
     const others = allServices.filter(s => s.key !== serviceKey);
 
@@ -1197,7 +1835,7 @@
             ${allServices.map(s => `
               <a href="${s.url}" class="service-subnav-pill ${s.key === serviceKey ? 'active' : ''}">
                 <span>${s.num}</span>
-                <span>${escapeHtml(s[currentLang].title)}</span>
+                <span>${escapeHtml(getLocalized(s, currentLang).title)}</span>
               </a>
             `).join('')}
           </div>
@@ -1227,6 +1865,25 @@
             </div>
           </div>
 
+          
+          <div class="exp-highlight-card gloss-card mb-5">
+            <div class="d-flex flex-column flex-md-row align-items-md-center gap-4">
+              <div class="exp-badge-box">
+                <div class="exp-badge-num">14</div>
+                <div class="exp-badge-sub">${escapeHtml(dict.exp_badge_sub)}</div>
+              </div>
+              <div>
+                <div class="small fw-bold text-uppercase mb-2" style="color: #68E6C0; letter-spacing: 0.08em;">${escapeHtml(dict.exp_kicker)}</div>
+                <h2 class="h3 fw-bold text-white mb-2">${escapeHtml(dict.exp_title)}</h2>
+                <p class="mb-3" style="color: rgba(235,244,252,0.90);">${escapeHtml(dict.exp_text)}</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="exp-pill">${escapeHtml(dict.exp_tag1)}</span>
+                  <span class="exp-pill">${escapeHtml(dict.exp_tag2)}</span>
+                  <span class="exp-pill">${escapeHtml(dict.exp_tag3)}</span>
+                </div>
+              </div>
+            </div>
+          </div>
           <h2 class="h3 fw-bold mb-4">${escapeHtml(dict.srv_process_title)}</h2>
           <div class="row g-3 g-md-4 mb-5">
             ${content.steps.map(([st, sd], idx) => `
@@ -1274,7 +1931,7 @@
                 <a href="${o.url}" class="service-switch-card gloss-card">
                   <div>
                     <div class="small fw-bold" style="color: var(--color-accent);">${o.num}</div>
-                    <div class="fw-bold" style="color: var(--text-heading);">${escapeHtml(o[currentLang].title)}</div>
+                    <div class="fw-bold" style="color: var(--text-heading);">${escapeHtml(getLocalized(o, currentLang).title)}</div>
                   </div>
                   <svg class="icon-dir flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent);"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </a>
@@ -1293,7 +1950,7 @@
     currentLightboxList = filtered;
 
     grid.innerHTML = filtered.map((item, idx) => {
-      const [catLabel, title] = item[currentLang];
+      const [catLabel, title] = getLocalized(item, currentLang);
       return `
         <div class="col-12 col-sm-6 col-lg-4 reveal in-view">
           <article class="supply-card gloss-card" tabindex="0" role="button" data-idx="${idx}" aria-label="${escapeHtml(title)}">
@@ -1329,7 +1986,7 @@
     if (!modalEl || !currentLightboxList.length) return;
     currentLightboxIdx = (idx + currentLightboxList.length) % currentLightboxList.length;
     const item = currentLightboxList[currentLightboxIdx];
-    const [catLabel, title, desc] = item[currentLang];
+    const [catLabel, title, desc] = getLocalized(item, currentLang);
     document.getElementById('lightboxCat').textContent = catLabel;
     document.getElementById('lightboxTitle').textContent = title;
     document.getElementById('lightboxDesc').textContent = desc;
@@ -1344,7 +2001,7 @@
     const container = document.getElementById('homeFaqAccordion');
     if (!container) return;
     container.innerHTML = FAQS.map((faq, i) => {
-      const [q, a] = faq[currentLang];
+      const [q, a] = getLocalized(faq, currentLang);
       const isFirst = i === 0;
       return `
         <div class="accordion-item">
@@ -1371,20 +2028,20 @@
     const items = [
       ...Object.values(SERVICES_DATA).map(s => ({
         type: dict.services_kicker,
-        title: s[currentLang].title,
-        desc: s[currentLang].tagline,
+        title: getLocalized(s, currentLang).title,
+        desc: getLocalized(s, currentLang).tagline,
         href: s.url
       })),
       ...SUPPLIES.map(sp => ({
-        type: sp[currentLang][0],
-        title: sp[currentLang][1],
-        desc: sp[currentLang][2],
+        type: getLocalized(sp, currentLang)[0],
+        title: getLocalized(sp, currentLang)[1],
+        desc: getLocalized(sp, currentLang)[2],
         href: `${homePrefix}#medical-supplies`
       })),
       ...FAQS.map(f => ({
         type: dict.faq_kicker,
-        title: f[currentLang][0],
-        desc: f[currentLang][1],
+        title: getLocalized(f, currentLang)[0],
+        desc: getLocalized(f, currentLang)[1],
         href: `${homePrefix}#faq`
       }))
     ];
@@ -1428,8 +2085,18 @@
     document.documentElement.setAttribute('dir', dir);
     updateBootstrapDir(dir);
 
-    document.querySelectorAll('.lang-btn').forEach(btn => {
+    const meta = LANG_META[lang] || LANG_META.en;
+    document.querySelectorAll('.lang-dropdown-item').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    document.querySelectorAll('[data-active-flag]').forEach(el => {
+      el.innerHTML = meta.flag;
+    });
+    document.querySelectorAll('[data-active-lang-code]').forEach(el => {
+      el.textContent = meta.code;
+    });
+    document.querySelectorAll('[data-active-lang-label]').forEach(el => {
+      el.textContent = meta.label;
     });
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
@@ -1459,7 +2126,7 @@
       applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
     });
 
-    document.querySelectorAll('.lang-btn').forEach(btn => {
+    document.querySelectorAll('.lang-dropdown-item').forEach(btn => {
       btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
     });
 
@@ -1498,12 +2165,12 @@
     }
 
     const contactForm = document.getElementById('contactForm');
-    const submitWaBtn = document.getElementById('submitWaBtn');
+    const submitMailBtn = document.getElementById('submitMailBtn');
     const normalizeDigits = s => s
       .replace(/[٠-٩]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
       .replace(/[۰-۹]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)));
 
-    function buildWhatsAppUrl() {
+    function buildMailtoUrl() {
       const dict = I18N[currentLang];
       const nameVal = document.getElementById('cName')?.value || '';
       const contactVal = document.getElementById('cContact')?.value || '';
@@ -1521,15 +2188,15 @@
       ];
       const body = fields
         .filter(([, value]) => value && value.trim())
-        .map(([label, value]) => `*${label.replace(/\s*\*$/, '')}:* ${value.trim()}`)
+        .map(([label, value]) => `${label.replace(/\s*\*$/, '')}: ${value.trim()}`)
         .join('\n');
-      const text = `${dict.wa_header}\n${body}`;
-      return `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(text)}`;
+      const subject = serviceVal ? `${dict.wa_header} - ${serviceVal}` : dict.wa_header;
+      return `mailto:${COMPANY.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
 
-    function syncWhatsAppLinks() {
-      const url = buildWhatsAppUrl();
-      submitWaBtn?.setAttribute('href', url);
+    function syncContactMailLinks() {
+      const url = buildMailtoUrl();
+      submitMailBtn?.setAttribute('href', url);
       return url;
     }
 
@@ -1556,47 +2223,47 @@
     }
 
     if (contactForm) {
-      syncWhatsAppLinks();
+      syncContactMailLinks();
       ['cName', 'cContact', 'cCompany', 'cService', 'cMessage'].forEach(id => {
         const el = document.getElementById(id);
         el?.addEventListener('input', () => {
           el.classList.remove('is-invalid');
-          syncWhatsAppLinks();
+          syncContactMailLinks();
         });
-        el?.addEventListener('change', syncWhatsAppLinks);
+        el?.addEventListener('change', syncContactMailLinks);
       });
 
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.addEventListener('click', () => setTimeout(syncWhatsAppLinks, 0));
+      document.querySelectorAll('.lang-dropdown-item').forEach(btn => {
+        btn.addEventListener('click', () => setTimeout(syncContactMailLinks, 0));
       });
 
-      submitWaBtn?.addEventListener('click', e => {
+      submitMailBtn?.addEventListener('click', e => {
         if (!validateContactForm()) {
           e.preventDefault();
           return;
         }
-        const url = syncWhatsAppLinks();
-        const waLink = document.getElementById('waDirectLink');
-        if (waLink) waLink.setAttribute('href', url);
-        const successBox = document.getElementById('formSuccess');
-        successBox?.classList.remove('d-none');
+        const url = syncContactMailLinks();
+        const directLink = document.getElementById('mailDirectLink');
+        if (directLink) directLink.setAttribute('href', url);
+        document.getElementById('formSuccess')?.classList.remove('d-none');
         setTimeout(() => {
           contactForm.reset();
-          syncWhatsAppLinks();
-        }, 200);
+          syncContactMailLinks();
+        }, 250);
       });
 
       contactForm.addEventListener('submit', e => {
         e.preventDefault();
         if (!validateContactForm()) return;
-        const url = syncWhatsAppLinks();
-        const waLink = document.getElementById('waDirectLink');
-        if (waLink) waLink.setAttribute('href', url);
+        const url = syncContactMailLinks();
+        const directLink = document.getElementById('mailDirectLink');
+        if (directLink) directLink.setAttribute('href', url);
         document.getElementById('formSuccess')?.classList.remove('d-none');
-        const win = window.open(url, '_blank');
-        if (win) win.opener = null;
-        contactForm.reset();
-        syncWhatsAppLinks();
+        window.location.href = url;
+        setTimeout(() => {
+          contactForm.reset();
+          syncContactMailLinks();
+        }, 250);
       });
     }
 
